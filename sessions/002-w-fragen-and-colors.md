@@ -55,3 +55,12 @@ Tutor asked `Wo wohnst du?`. Learner answered `Hallo. Ich wohne Iran.` The answe
 - Learner responded `Ich arbeite remote zu hause`. Good understandable sentence, correctly inflected `ich arbeite`, only noun `Hause` needs capitalization.
 - Tutor corrected to `Ich arbeite remote zu Hause.`; offered idiomatic alternatives `Ich arbeite im Homeoffice.` / `Ich arbeite von zu Hause aus.`
 - Homework/next step: respond to `Arbeitest du morgen auch?` without copying a model. Colors/reading/listening still pending.
+
+## Resumed with exact textbook pages — 2026-12-13
+- Learner explicitly requested book-based instruction and then said to continue.
+- Tutor re-opened the user's actual two source PDFs and checked **Klipp und Klar Step 2** printed pp. 12–13 (PDF pages 13–14). Lesson is `Was machst du? Wie heißen Sie?`, covering W-questions; book p. 13 has exercises: (1) match questions/answers, (2) train dialogue, (3) make questions from answers, (4) Bürokratie dialogue.
+- Complementary **Practice Makes Perfect 2nd edition** Chapter 4 (printed pp. 30–35; PDF pp. 37–42) covers `wo`, `wie`, `wer`, `was`, `wann` and location/question exercises. Chapter 4 starts on printed p. 26, with titles; do not claim all these pages are W-questions.
+- Tutor explained `Wo?`, `Woher?`, `Wohin?`, `Wer?`, `Wann?`, `Was?` and W-word + verb + subject typical order (with `Wer` as subject where applicable).
+- Supplemental colors were previously introduced in conversation but **not part of this targeted book page**; defer color quiz until finishing book Step 2.
+- Next: **Klipp und Klar printed p. 13 Exercise 1, question 2**: `Wer kommt mit?`. Expected book matching answer `e) Wir!`; user has **not** answered yet. Then work through remaining questions and train conversation without skipping the book's exercise sequence.
+- No new student performance yet on this resumed lesson, so do not mark any new skills practiced/mastered.
