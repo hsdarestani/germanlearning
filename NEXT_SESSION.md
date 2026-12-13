@@ -1,20 +1,36 @@
 # NEXT SESSION — authoritative handoff
 
-**Last updated:** 2026-11-14
-**Current session:** 002 — beginner W-questions, location and basic verbs; ongoing.
-**Approximate learner level:** Pre-A1 / emerging A1.
+**Last updated:** 2026-12-13
+**Current lesson:** 002 — **Klipp und Klar, Step 2 W-Fragen**, printed pp. 12–13 (PDF pages 13–14). **Practice Makes Perfect Ch. 4**, specifically the interrogative/location sections printed pp. 30–35 (PDF pages 37–42). Lesson not yet completed.
+**Level:** provisional Pre-A1 / emerging A1.
 
-## Current exchange
-- Lesson 001: introductory self-presentation, origins and basic questions practiced with prompts; some conjugation and spelling weak points remain.
-- In lesson 002 learner has successfully asked `Wo wohnst du?`, answered `Arbeitest du heute?` with `Ja, ich arbeite heute`, and answered `Wo arbeitest du?` with `Ich arbeite remote zu hause`.
-- Last response is understandable and uses `ich arbeite` correctly. Tutor explained capitalization: `Ich arbeite remote zu Hause.` and natural alternatives `Ich arbeite im Homeoffice.` and `Ich arbeite von zu Hause aus.`
-- Previously, `Ich wohne Iran` required `Ich wohne im Iran`; this correction is not yet independently retested.
-- Learning sources: K&K Unit 2 on W-questions (printed pp. 12–13); PMP Chapter 4 (interrogatives and locations). Time adverbs `heute` and `morgen` and supplemental colors `rot`, `blau`, `grün` were introduced, not yet checked for recall.
+## Latest student instruction
+The student questioned whether teaching was really following the two books. Tutor acknowledged drifting from the actual exercises and promised to follow the textbooks, with Klipp und Klar the main sequence and Practice Makes Perfect supplementary. User said `خب بریم` (let's start).
 
-## Next action
-**Tutor has just asked `Arbeitest du morgen auch?` (Do you work tomorrow too?). Wait for the learner's answer**, then correct if needed and continue one question at a time with Persian help when necessary.
+## Most recent textbook-anchored instruction (2026-12-13)
+Teacher examined the actual book PDFs and summarized W-questions:
+- Wo? where (location)
+- Woher? where from (origin)
+- Wohin? where to (destination)
+- Wer? who
+- Wann? when
+- Was? what
 
-After the answer, offer a mini-review distinguishing `Wo?` / `Woher?` and basic `du/wir` endings, and then a simple color vocabulary check. A separate reading task and genuine auditory comprehension check are still pending. Do not score pronunciation from textual transcripts. Never assume mastery from a single guided phrase.
+German W-question typically has interrogative + conjugated verb + subject (except a question word used as subject, like `Wer kommt mit?`).
+Student has not yet responded to this renewed sequence.
 
-## Persistence
-Read `PROGRESS.md`, `sessions/002-w-fragen-and-colors.md`, `MISTAKES.md` and `VOCABULARY.md` when restarting. Save real outcomes, then update this file last. Repository is public: avoid storing personally identifying details and exact employer or address.
+## **Exact next task**
+Proceed with **Klipp und Klar printed p. 13, Exercise 1** `Wer ...? Wo ...? Was ...?`, beginning with its **question 2: `Wer kommt mit?`** (book match `e) Wir!`). Ask learner for the matching answer, optionally offer a few brief choices and keep the learner engaged. The book's first matching item is already solved in print (`Wohin fahren Sie?` → `Nach Bern.`). Continue other Exercise 1 matches, then Exercise 2 `Ein Dialog im Zug`, then Exercise 3 `Fragen Sie!`, then Exercise 4 `Bürokratie`. Do not reproduce extended copyrighted pages in chat; refer to PDF page and use short excerpts and original support examples.
+
+After completed book exercises, check speaking, writing and reading with original exercises; listening only if actual audio is available. Record every actual response/correction in `sessions/002-w-fragen-and-colors.md`. Make no mastery claims before learner responds.
+
+## Previous assessed skills
+- Learner asked `Wo wohnst du?` correctly.
+- `Ich wohne Iran` corrected to `Ich wohne im Iran`.
+- `Ich bin arbeite` corrected and successfully repeated as `Ich arbeite`.
+- Correct `Ja, ich arbeite heute` and work-from-home sentence with `zu Hause` capitalization issue.
+- Earlier lesson 001 initial conjugations 2/4, yes/no question 1/1; guided voice introduction improved with corrections.
+- `Arbeitest du morgen auch?` previously asked but never answered; do not force that question now, as user's explicit preference is the book's sequence.
+
+## Restart protocol
+Read README, PROGRESS, CURRICULUM, the lesson 002 journal and this file. Continue one question at a time, with Persian brief explanations and German practice. Repo public: do not store identity/address/employer. Update session/progress from actual evidence and this handoff **last**.
